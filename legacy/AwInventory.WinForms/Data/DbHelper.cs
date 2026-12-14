@@ -8,18 +8,18 @@ namespace AwInventory.WinForms.Data
     // 所有資料庫存取都放這裡
     public static class DbHelper
     {
-        // 連線資訊從使用者層級環境變數讀取（TKU_LEGACY_SQL_*）
+        // 連線資訊從使用者層級環境變數讀取（_DB_*）
         public static string ConnectionString
         {
             get
             {
-                string server = Environment.GetEnvironmentVariable("TKU_LEGACY_SQL_SERVER");
+                string server = Environment.GetEnvironmentVariable("_DB_HOST");
                 if (server == null || server == "") server = "localhost";
-                string database = Environment.GetEnvironmentVariable("TKU_LEGACY_SQL_DATABASE");
+                string database = Environment.GetEnvironmentVariable("_DB_NAME");
                 if (database == null || database == "") database = "AdventureWorks";
-                string user = Environment.GetEnvironmentVariable("TKU_LEGACY_SQL_USER");
+                string user = Environment.GetEnvironmentVariable("_DB_USER");
                 if (user == null || user == "") user = "sa";
-                string password = Environment.GetEnvironmentVariable("TKU_LEGACY_SQL_PASSWORD");
+                string password = Environment.GetEnvironmentVariable("_DB_PASS");
                 return "Data Source=" + server + ";Initial Catalog=" + database + ";User ID=" + user + ";Password=" + password + ";";
             }
         }
@@ -28,7 +28,7 @@ namespace AwInventory.WinForms.Data
         {
             get
             {
-                string server = Environment.GetEnvironmentVariable("TKU_LEGACY_SQL_SERVER");
+                string server = Environment.GetEnvironmentVariable("_DB_HOST");
                 if (server == null || server == "") server = "localhost";
                 return server;
             }

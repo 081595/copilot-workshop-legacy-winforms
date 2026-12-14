@@ -17,7 +17,7 @@ namespace AwInventory.WinForms.Forms
         {
             object count = DbHelper.ExecuteScalar("SELECT COUNT(*) FROM Production.Product");
             if (count == null)
-                lblStatus.Text = "無法連線到 " + DbHelper.ServerName + "，請檢查 TKU_LEGACY_SQL_* 環境變數";
+                lblStatus.Text = "無法連線到 " + DbHelper.ServerName + "，請檢查 _DB_* 環境變數";
             else
                 lblStatus.Text = "已連線：" + DbHelper.ServerName + "，產品 " + count.ToString() + " 筆";
         }

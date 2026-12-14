@@ -29,7 +29,7 @@
 
 | 變數 | 內容 | 沒設時的預設 |
 |---|---|---|
-| TKU_LEGACY_SQL_SERVER | SQL Server 伺服器名稱 | localhost |
-| TKU_LEGACY_SQL_DATABASE | 資料庫名稱 | AdventureWorks |
-| TKU_LEGACY_SQL_USER | 登入帳號 | sa |
-| TKU_LEGACY_SQL_PASSWORD | 登入密碼（講師現場提供） | 無 |
+| _DB_HOST | SQL Server 伺服器名稱 | localhost |
+| _DB_NAME | 資料庫名稱 | AdventureWorks |
+| _DB_USER | 登入帳號 | sa |
+| _DB_PASS | 課堂的 sa 密碼 | 無 |
